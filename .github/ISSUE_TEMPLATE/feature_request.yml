@@ -26,6 +26,6 @@ body:
       label: Importance
       description: How important is this feature to you?
       options:
-        - would be nice to have
-        - would make my workflow easier
-        - it's blocking my usage of Mistral Vibe as a CLI tool
+        - nice to have
+        - would make my life easier
+        - blocks me from using Mistral Vibe
